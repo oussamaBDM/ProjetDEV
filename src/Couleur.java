@@ -1,0 +1,3 @@
+enum Couleur{
+    BLANC,NOIR;
+}

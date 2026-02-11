@@ -1,0 +1,154 @@
+===================================
+Le jeu de la Dame
+===================================
+
+Bienvenue dans notre jeu !
+
+
+
+Appuie sur Entrée pour commencer...
+a
+Appuie simplement sur Entrée pour continuer, pas besoin de taper autre chose !
+[ENTRÉE]
+Super ! C'est parti !
+
+Bonjour a vous et bienvenue dans notre jeu 'Le jeu de la Dame' ! Voici les règles :
+
+
+2 equipes s'affrontent sur un plateau, les pions BLANCS et les pions NOIR.
+Le but est très simple : avancer sur le plateau et éliminer tous vos adversaires jusqu'à ce qu'il ne reste plus aucun pion adverse en jeu.
+Le pion peut avancer d'une case soit en ligne droite, soit en diagonale, selon la direction choisie. À toi de bien choisir ta trajectoire pour avancer et surprendre tes adversaires !
+Pour faire avancer ton pion, commence par entrer la lettre (en majuscule) de sa position, puis le chiffre qui lui correspond !
+
+Seulement avancer ne sera pas aussi facile que vous le pensez :)
+
+À chaque tour, tu devras répondre à une question. Tu auras trois réponses possibles, mais une seule est correcte !
+
+Si tu choisis la bonne réponse alors tu pourras avancer.
+Si tu choisis la mauvaise réponse, pas de chance ! Tu resteras sur ta case pour ce tour.
+Plus tu avances, plus les questions deviennent difficiles. Prépare-toi à réfléchir davantage à chaque étape !
+
+Si ton pion atteint la dernière case de l'autre côté du plateau, bravo ! Il se transforme en reine, la pièce la plus forte du jeu. Avec une reine, tu pourras être encore plus puissant pour éliminer les autres pions !
+
+Bravo, tu sais maintenant tout ce qu'il faut pour jouer ! Amuse-toi bien, et surtout, n'oublie pas d'apprendre en t'amusant !
+
+
+Appuie sur Entrée pour continuer vers le jeu...
+[ENTRÉE]
+Bon jeu !
+
+
+
+
+
+    A   B   C   D   E   F   G   H
+  +---+---+---+---+---+---+---+---+
+1 |   | ♙ |   | ♙ |   | ♙ |   | ♙ | 1
+  +---+---+---+---+---+---+---+---+
+2 | ♙ |   | ♙ |   | ♙ |   | ♙ | | 2
+  +---+---+---+---+---+---+---+---+
+3 |   | # |   | # |   | # |   | # | 3
+  +---+---+---+---+---+---+---+---+
+4 | # |   | # |   | # |   | # |   | 4
+  +---+---+---+---+---+---+---+---+
+5 |   | # |   | # |   | # |   | # | 5
+  +---+---+---+---+---+---+---+---+
+6 | # |   | # |   | # |   | # |   | 6
+  +---+---+---+---+---+---+---+---+
+7 |   | ♟ |   | ♟ |   | ♟ |   | ♟| 7
+  +---+---+---+---+---+---+---+---+
+8 | ♟ |   | ♟ |   | ♟ |   | ♟ |  | 8
+  +---+---+---+---+---+---+---+---+
+    A   B   C   D   E   F   G   H
+
+Voyons voir qui va commencer cette partie ?
+
+C'est a Oussama de commencer !
+
+
+Oussama choisis le pion à déplacer (ex: C2) : 
+> C7
+Ce n'est pas un pion de votre couleur, ou la case est vide. Réessayez : 
+> B7
+Oussama, choisis la case d'arrivée (ex: D3) : 
+> A6
+
+Quelle est la capitale du Japon ?
+1) Pékin
+2) Tokyo
+3) Séoul
+Votre choix (1, 2 ou 3) : 
+> 2
+Bonne réponse ! Ton pion avance.
+
+    A   B   C   D   E   F   G   H
+  +---+---+---+---+---+---+---+---+
+1 | # | ♙ | # | ♙ | # | ♙ | # | ♙ | 1
+  +---+---+---+---+---+---+---+---+
+2 | ♙ | # | ♙ | # | ♙ | # | ♙ | # | 2
+  +---+---+---+---+---+---+---+---+
+3 | # |   | # |   | # |   | # |   | 3
+  +---+---+---+---+---+---+---+---+
+4 |   | # |   | # |   | # |   | # | 4
+  +---+---+---+---+---+---+---+---+
+5 | # |   | # |   | # |   | # |   | 5
+  +---+---+---+---+---+---+---+---+
+6 | ♟ | # |   | # |   | # |   | # | 6
+  +---+---+---+---+---+---+---+---+
+7 | # |   | # | ♟ | # | ♟ | # | ♟ | 7
+  +---+---+---+---+---+---+---+---+
+8 | ♟ | # | ♟ | # | ♟ | # | ♟ | # | 8
+  +---+---+---+---+---+---+---+---+
+    A   B   C   D   E   F   G   H
+
+Birame choisis le pion à déplacer (ex: C2) : 
+> A2
+Birame, choisis la case d'arrivée (ex: D3) : 
+> B3
+
+Question pour avancer : Quelle est la capitale de l'Espagne ?
+1) Barcelone
+2) Lisbonne
+3) Madrid
+Votre choix (1, 2 ou 3) : 
+> 2
+Mauvaise réponse ! Dommage, tu restes sur ta case.
+
+    A   B   C   D   E   F   G   H
+  +---+---+---+---+---+---+---+---+
+1 | # | ♙ | # | ♙ | # | ♙ | # | ♙ | 1
+  +---+---+---+---+---+---+---+---+
+2 | ♙ | # | ♙ | # | ♙ | # | ♙ | # | 2
+  +---+---+---+---+---+---+---+---+
+3 | # |   | # |   | # |   | # |   | 3
+  +---+---+---+---+---+---+---+---+
+4 |   | # |   | # |   | # |   | # | 4
+  +---+---+---+---+---+---+---+---+
+5 | # |   | # |   | # |   | # |   | 5
+  +---+---+---+---+---+---+---+---+
+6 | ♟ | # |   | # |   | # |   | # | 6
+  +---+---+---+---+---+---+---+---+
+7 | # |   | # | ♟ | # | ♟ | # | ♟ | 7
+  +---+---+---+---+---+---+---+---+
+8 | ♟ | # | ♟ | # | ♟ | # | ♟ | # | 8
+  +---+---+---+---+---+---+---+---+
+    A   B   C   D   E   F   G   H
+
+C'est a Oussama de jouer !
+
+LA PARTIE EST TERMINÉE !
+
+        ___________      
+      '._==_==_=_.'     
+      .-\:      /-.    
+     | (|:.     |) |    
+      '-|:.     |-'     
+        \::.    /      
+         '::. .'        
+           ) (          
+         _.' '._        
+        `"""""""`
+
+        🏆  VICTOIRE DE Oussama  🏆
+
+        Bravo ! Tu as éliminé tous les pions adverses.
